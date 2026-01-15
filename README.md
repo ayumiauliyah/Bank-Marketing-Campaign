@@ -80,3 +80,5 @@ Lalu, berdasarkan grafik yang terbentuk, kebanyakan nasabah potensial bekerja pa
 
 Hal - hal yang dapat dilakukan untuk mengembangkan project ini dan modelnya lebih baik lagi:
 - Menambah fitur ataupun kolom baru yang kemungkinan bisa berhubungan dengan ketertarikan dalam membuka akun term deposit, seperti jumlah keluarga yang ditanggung, profil risiko investor (low-risker, moderat, high-risker), gaji atau pendapatannya, dan lain - lain.
+
+PPT: https://www.canva.com/design/DAG-QgwjHAY/8nf4mlUeRGCihzt4A4ea1g/edit?utm_content=DAG-QgwjHAY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
